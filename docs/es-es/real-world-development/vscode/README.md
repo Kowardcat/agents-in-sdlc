@@ -1,9 +1,10 @@
 ---
 slug: es-es/real-world-development/vscode
 title: "VS Code"
+description: "Usa VS Code, GitHub Copilot Chat, MCP y agentes personalizados para crear, probar y revisar una funcionalidad en Tailspin Toys."
 authors:
   - geektrainer
-lastUpdated: 2026-06-30
+lastUpdated: 2026-09-18
 ---
 
 **[GitHub Copilot Chat](https://code.visualstudio.com/docs/copilot/chat/copilot-chat)** en VS Code lleva GitHub Copilot al editor de código que ya utilizas. Al trabajar en Visual Studio Code (y GitHub Codespaces), dirigirás Copilot Chat en modo agente, conectarás herramientas externas mediante MCP y utilizarás agentes personalizados, todo ello sin salir del IDE, donde Copilot puede ver todos tus archivos, el terminal y los problemas.
@@ -14,12 +15,12 @@ Empezarás por añadir instrucciones personalizadas y observar cómo las sigue C
 
 | Ejercicio | Tema | Descripción |
 |----------|-------|-------------|
-| [0. Requisitos previos][ex0] | Configuración | Crea tu repositorio y tu codespace |
-| [1. Instrucciones personalizadas][ex1] | Contexto | Añade y verifica instrucciones personalizadas en VS Code |
+| [0. Requisitos previos][ex0] | Configuración | Crea tu repositorio y codespace |
+| [1. Instrucciones personalizadas][ex1] | Contexto | Añade instrucciones personalizadas en VS Code y comprueba que se apliquen |
 | [2. Modo agente][ex2] | Generación de código | Crea una funcionalidad de filtrado con el modo agente |
 | [3. MCP con Playwright][ex3] | Herramientas externas | Prueba la funcionalidad en un navegador con el servidor MCP de Playwright |
 | [4. Agentes personalizados][ex4] | Agentes especializados | Revisa y utiliza agentes personalizados |
-| [5. Gestión de agentes][ex5] | Supervisión | Supervisa y dirige sesiones de agentes |
+| [5. Gestión de agentes][ex5] | Supervisión | Supervisa y orienta las sesiones de los agentes |
 | [6. Iteración][ex6] | Revisión | Revisa el trabajo de Copilot localmente y elige los siguientes pasos |
 | [Opcional: Incorporar Foundry][foundry-toolkit] | Agentes de IA | Prepara un modelo, implementa un agente y conéctalo al sitio en tres módulos con VS Code y Foundry Toolkit |
 

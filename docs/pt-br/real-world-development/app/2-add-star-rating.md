@@ -3,10 +3,10 @@ title: "Lição 2 - Adicionar avaliações por estrelas: uma melhoria rápida"
 description: "Inicie sua primeira sessão de agente no aplicativo GitHub Copilot, faça uma pequena alteração nos cards dos jogos e integre-a como seu primeiro pull request."
 authors:
   - geektrainer
-lastUpdated: 2026-07-09
+lastUpdated: 2026-10-22
 ---
 
-Na lição anterior, você conheceu o espaço de trabalho e usou um chat rápido. Agora é hora de iniciar uma **sessão de agente** e fazer sua primeira alteração no projeto. A mudança será pequena: os dados dos jogos já têm uma avaliação por estrelas, mas os cards dos jogos na página inicial ainda não a exibem. Você pedirá ao agente que mostre essa avaliação, revisará a alteração e fará o merge dela como seu primeiro pull request.
+Agora que você conhece o espaço de trabalho e usou um chat rápido, é hora de iniciar uma **sessão de agente** e fazer sua primeira alteração no projeto. A mudança será pequena: os dados dos jogos já têm uma avaliação por estrelas, mas os cards dos jogos na página inicial ainda não a exibem. Você pedirá ao agente que mostre essa avaliação, revisará a alteração e fará o merge dela como seu primeiro pull request.
 
 Nesta lição, você vai:
 
@@ -26,14 +26,20 @@ Uma **sessão** é uma conversa com um agente executada em seu próprio espaço 
 
 Em uma sessão, você verá três elementos: a **conversa** com o agente, a **atividade de ferramentas** do agente enquanto ele explora e edita arquivos e a lista de **arquivos alterados** com os respectivos diffs.
 
+## Anatomia de uma sessão
+
+Uma **sessão** é uma conversa com um agente executada em seu próprio espaço de trabalho isolado. Cada sessão recebe um **git worktree e uma branch dedicados**, o que permite executar várias sessões ao mesmo tempo — uma adicionando um recurso e outra corrigindo um bug — sem que as alterações entrem em conflito. Suas sessões aparecem na barra lateral agrupadas por repositório; selecione qualquer uma para acessá-la.
+
+Em uma sessão, você verá três elementos: a **conversa** com o agente, a **atividade de ferramentas** do agente enquanto ele explora e edita arquivos e a lista de **arquivos alterados** com os respectivos diffs.
+
 ## Iniciar uma sessão e solicitar a alteração
 
 Vamos iniciar uma nova sessão para começar a explorar o projeto e implementar o recurso. Em uma [lição anterior][prior-lesson], você adicionou o projeto por meio do repositório do GitHub. Criaremos uma nova sessão para esse repositório e solicitaremos a alteração.
 
-1. Volte ao aplicativo GitHub Copilot ou abra-o.
-2. Selecione **+** ao lado de **Projects**.
+1. Retorne ao aplicativo GitHub Copilot ou abra-o.
+2. Selecione **+** na parte superior da barra lateral para iniciar uma sessão.
 3. Selecione `tailspin-toys` como repositório.
-4. Escolha **new working tree** e o modo **Interactive** abaixo da caixa de prompt. Use o prompt a seguir para solicitar a alteração:
+4. Escolha uma **new working tree** e o modo **Interactive** abaixo da caixa de prompt. Use o prompt a seguir para solicitar a alteração:
 
     ```plaintext
     Show each game's starRating out of 5 in the game cards on the list page. If the rating is null, show "No rating yet". Keep the card layout as it is, add tests, and run the relevant checks.
@@ -47,7 +53,7 @@ O aplicativo Copilot começa criando um novo worktree, uma cópia isolada do pro
 
 Todas as alterações geradas por IA devem ser revisadas antes do merge, mesmo as pequenas. Vamos explorar as alterações diretamente no aplicativo Copilot.
 
-1. No canto superior direito do aplicativo, selecione **Toggle review panel**. A tela de diff será aberta com todas as alterações pendentes feitas pelo Copilot.
+1. No canto superior direito do aplicativo, selecione **Toggle review panel**. No painel que abrir, selecione **Changes** para ver os arquivos alterados e seus diffs.
 
     ![Barra de ferramentas superior do aplicativo GitHub Copilot com uma seta apontando para o botão Toggle review panel à direita de Create PR](../../../_images/app-2-review-panel.png)
 
@@ -72,7 +78,7 @@ Todas as alterações geradas por IA devem ser revisadas antes do merge, mesmo a
 
 Revise os resultados das verificações automatizadas do agente antes de abrir um navegador. Confirme que os testes cobrem um `starRating` numérico e a alternativa para `null`. Um pré-requisito ausente ou uma verificação ignorada não conta como aprovação; revise qualquer solicitação de instalação antes de aprová-la.
 
-É claro que não devemos apenas ler o código e presumir que funciona. Vamos pedir ao Copilot que abra o site para examinarmos a interface atualizada. Para isso, podemos pedir que ele inicie o site e o abra em um canvas de navegador.
+Não devemos apenas ler o código e presumir que funciona. Vamos pedir ao Copilot que abra o site para examinarmos a interface atualizada. Para isso, podemos pedir que ele inicie o site e o abra em um canvas de navegador.
 
 > [!TIP]
 > Um canvas é um widget interativo disponível dentro do próprio aplicativo Copilot. Você explorará opções personalizadas e até criará seu próprio canvas mais adiante, mas, por enquanto, usaremos o canvas de navegador integrado.
@@ -97,10 +103,11 @@ Você criou o recurso! Agora é hora de criar um pull request (PR) para fazer o 
 
 1. Selecione **Create PR** no canto superior direito.
 2. Se solicitado, selecione **Sign in with your browser** e siga as instruções para se autenticar.
-3. O Copilot começará a criar o PR.
-4. Selecione o indicador **PR** logo acima do chat para abrir o PR no painel de revisão e visualizá-lo. Faça as revisões necessárias nesse painel.
-5. Quando estiver tudo pronto, selecione **Ready to merge**.
-6. Na nova caixa de diálogo, selecione **Merge pull request** para fazer o merge do pull request.
+3. Se o Copilot explicar que a política do repositório exige uma issue correspondente antes de criar o PR, confirme que ele deve seguir esse processo.
+4. O Copilot começará a criar o PR.
+5. Selecione o indicador **PR** logo acima do chat para abrir o pull request no painel de revisão e visualizá-lo. Faça as revisões necessárias nesse painel.
+6. Quando estiver tudo pronto, selecione **Ready to merge**.
+7. Na nova caixa de diálogo, selecione **Merge pull request** para fazer o merge do pull request.
 
 ## Resumo e próximos passos
 

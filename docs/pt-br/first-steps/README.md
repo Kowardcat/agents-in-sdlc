@@ -6,7 +6,7 @@ authors:
 lastUpdated: 2026-09-28
 ---
 
-Os workshops de primeiros passos são introduções guiadas que ajudam você a explorar o GitHub Copilot sem precisar de uma aplicação existente ou de um cenário de desenvolvimento detalhado. Cada workshop começa com algo pequeno, apresenta o produto conforme você o usa e conduz você por um fluxo de trabalho completo.
+Os workshops de primeiros passos são introduções guiadas que ajudam você a explorar o GitHub Copilot sem precisar de uma base de código existente ou de um cenário de desenvolvimento detalhado. Cada workshop começa com algo pequeno, apresenta o produto conforme você o usa e conduz você por um fluxo de trabalho completo.
 
 Todos os workshops criam o mesmo Space Quiz a partir de uma pasta vazia, para que você possa escolher a ferramenta que quer conhecer ou concluir mais de um para comparar como cada uma funciona.
 
@@ -17,15 +17,15 @@ Todos os workshops criam o mesmo Space Quiz a partir de uma pasta vazia, para qu
 
 ### [Tour do aplicativo GitHub Copilot][copilot-app]
 
-Crie um Space Quiz colorido a partir de uma pasta vazia e percorra o ciclo de desenvolvimento: criar, aprimorar, testar, registrar instruções do projeto, publicar, planejar o trabalho, implementar issues, revisar e mesclar um pull request, automatizar tarefas recorrentes e explorar uma extensão de Canvas.
+Crie um Space Quiz colorido a partir de uma pasta vazia e percorra o ciclo de desenvolvimento: criar, aprimorar, testar, registrar instruções do projeto, publicar, planejar o trabalho, implementar issues, revisar e mesclar um pull request, automatizar tarefas recorrentes e explorar um fluxo de trabalho com Canvas.
 
 ### [Primeiros passos com o GitHub Copilot CLI][copilot-cli]
 
-Conheça o ciclo centrado no terminal: crie o projeto e revise os diffs antes de qualquer gravação no Git, execute sessões lado a lado em worktrees, planeje antes de editar, gerencie o contexto e, depois, crie, mescle e delegue trabalho sem sair do shell.
+Conheça o fluxo de trabalho centrado no terminal: crie o projeto e revise os diffs antes de qualquer alteração no Git, execute sessões lado a lado em worktrees, planeje antes de editar, gerencie o contexto e, depois, crie, mescle e delegue trabalho sem sair do shell.
 
 ### [Primeiros passos com o Visual Studio Code][vscode]
 
-Use o ciclo no editor: crie o projeto em um espaço de trabalho, aprimore elementos pelo navegador integrado, inspecione o contexto, teste antes de gravar no Git, planeje antes de editar e deixe as ferramentas do GitHub cuidar de issues, pull requests e sessões na nuvem sem sair do VS Code.
+Use o fluxo de trabalho no editor: crie o projeto em um workspace, aprimore elementos pelo navegador integrado, inspecione o contexto, teste antes de fazer alterações no Git, planeje antes de editar e deixe as ferramentas do GitHub cuidar de issues, pull requests e sessões na nuvem sem sair do VS Code.
 
 [james]: https://github.com/jamesmontemagno
 [source-lab]: https://github.com/jamesmontemagno/first-steps-with-github-copilot
